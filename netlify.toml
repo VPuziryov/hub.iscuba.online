@@ -51,3 +51,9 @@ force = true
   for = "/*/egypt/*"
   [headers.values]
     Cache-Control = "no-cache"
+
+# Revalidate the sitemap when localized pages are added.
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Cache-Control = "no-cache"
