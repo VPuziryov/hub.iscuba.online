@@ -1,0 +1,20 @@
+a:not(.brand):not(.btn) { color:var(--mint); text-underline-offset:4px }
+.card { line-height:1.55; min-width:0; overflow-wrap:anywhere }
+.card p { color:var(--txt) }
+.intro { display:grid; grid-template-columns:32% 1fr; align-items:center; gap:20px; margin-bottom:22px }
+.intro img { width:100%; height:auto; border-radius:14px; transform:rotate(1.4deg); box-shadow:var(--shadow) }
+.intro p:last-child, .card p:last-child { margin-bottom:0 }
+.route { border-top:1px solid var(--stroke); padding:16px 0 }
+.route:last-child { padding-bottom:0 }
+.route h3 { color:var(--mint); margin-bottom:6px }
+.route p { margin-bottom:6px }
+.route p:last-child { color:var(--muted) }
+@media(max-width:480px) {
+  .intro { grid-template-columns:1fr }
+  .intro img { width:56%; margin:auto }
+  .card { padding:18px }
+}
+header { flex-wrap:wrap; gap:10px }
+@media (max-width:560px) {
+  header .library { order:3; width:100%; font-size:14px }
+}

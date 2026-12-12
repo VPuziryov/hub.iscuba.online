@@ -6,30 +6,30 @@
   <title>Red Sea Liveaboard Routes in Egypt: North, South or Deep South? | iScuba</title>
   <meta name="description" content="Compare Egypt’s North, South and Deep South liveaboard routes by dive site, experience and season. Get the free iScuba PDF with maps and 24 dive sites.">
   <link rel="canonical" href="https://hub.iscuba.online/en/egypt/routes/">
+  <link rel="alternate" hreflang="en" href="https://hub.iscuba.online/en/egypt/routes/">
+  <link rel="alternate" hreflang="ru" href="https://hub.iscuba.online/ru/egypt/routes/">
+  <link rel="alternate" hreflang="de" href="https://hub.iscuba.online/de/egypt/routes/">
+  <link rel="alternate" hreflang="fr" href="https://hub.iscuba.online/fr/egypt/routes/">
+  <link rel="alternate" hreflang="it" href="https://hub.iscuba.online/it/egypt/routes/">
+  <link rel="alternate" hreflang="lv" href="https://hub.iscuba.online/lv/egypt/routes/">
+  <link rel="alternate" hreflang="pl" href="https://hub.iscuba.online/pl/egypt/routes/">
+  <link rel="alternate" hreflang="x-default" href="https://hub.iscuba.online/en/egypt/routes/">
   <link rel="stylesheet" href="/assets/css/base.css">
-  <style>
-    a:not(.brand, .btn) { color:var(--mint); text-underline-offset:4px }
-    .card { line-height:1.55 }
-    .card p { color:var(--txt) }
-    .intro { display:grid; grid-template-columns:32% 1fr; align-items:center; gap:20px; margin-bottom:22px }
-    .intro img { width:100%; height:auto; border-radius:14px; transform:rotate(1.4deg); box-shadow:var(--shadow) }
-    .intro p:last-child, .card p:last-child { margin-bottom:0 }
-    .route { border-top:1px solid var(--stroke); padding:16px 0 }
-    .route:last-child { padding-bottom:0 }
-    .route h3 { color:var(--mint); margin-bottom:6px }
-    .route p { margin-bottom:6px }
-    .route p:last-child { color:var(--muted) }
-    @media(max-width:480px) {
-      .intro { grid-template-columns:1fr }
-      .intro img { width:56%; margin:auto }
-      .card { padding:18px }
-    }
-  </style>
+  <link rel="stylesheet" href="/assets/css/egypt-routes.css">
 </head>
 <body>
 <header>
   <a class="brand" href="https://iscuba.online">iScuba.<small>online</small></a>
-  <a href="/en/egypt/">← Egypt library</a>
+  <a class="library" href="/en/egypt/">← Egypt library</a>
+  <select id="language" aria-label="Language">
+    <option value="ru">🇷🇺 RU</option>
+    <option value="en" selected>🇬🇧 EN</option>
+    <option value="de">🇩🇪 DE</option>
+    <option value="fr">🇫🇷 FR</option>
+    <option value="it">🇮🇹 IT</option>
+    <option value="lv">🇱🇻 LV</option>
+    <option value="pl">🇵🇱 PL</option>
+  </select>
 </header>
 <main>
   <div class="hero">
@@ -46,7 +46,7 @@
         </div>
       </div>
       <a class="btn secondary" href="/assets/downloads/red-sea-routes-en" target="_blank" rel="noopener"
-         onclick="fbq('trackCustom','click_egypt_routes');">Download the free routes guide (PDF)</a>
+         onclick="fbq('trackCustom','click_egypt_routes');">Download the free routes guide (PDF · English)</a>
     </div>
 
     <section class="card">
@@ -76,7 +76,7 @@
       <p><strong>July–August</strong> · The calendar highlights the Brothers, Daedalus and Elphinstone for experienced divers. Warm water can still mean strong currents.</p>
       <p><strong>September–October</strong> · All three regions are on the shortlist. Compare the sites on each departure. Actual conditions and stops can change.</p>
       <a href="/assets/downloads/EGYPT-ROUTES-BY-SEASON-en.pdf?v=20261101" target="_blank" rel="noopener"
-         onclick="fbq('trackCustom','click_egypt_seasons');">See the full seasonal calendar (PDF)</a>
+         onclick="fbq('trackCustom','click_egypt_seasons');">See the full seasonal calendar (PDF · English)</a>
     </section>
 
     <section class="card">
@@ -94,5 +94,6 @@
 <script src="/assets/js/pixel.js"></script>
 <script src="/assets/js/base.js"></script>
 
+<script src="/assets/js/egypt-links.js"></script>
 </body>
 </html>
