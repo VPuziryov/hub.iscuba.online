@@ -23,9 +23,12 @@
 <style>
 .hero p { max-width: 62ch; margin-inline: auto; line-height: 1.5; }
 .hero .author { margin-top: 10px; font-size: 14px; }
-.card details { margin-top: 16px; border-top: 1px solid var(--stroke); font-size: 14px; line-height: 1.55; }
-.card summary { color: var(--mint); cursor: pointer; padding: 13px 0 4px; min-height: 44px; font-weight: 600; }
-.card details p { margin: 8px 0; }
+.card details { margin: 14px 0 0; padding: 0 12px; font-size: 14px; line-height: 1.55; }
+.card summary { color: var(--mint); cursor: pointer; padding: 10px 0; min-height: 44px; font-weight: 600; }
+.card summary::after { content: ""; flex: 0 0 7px; height: 7px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); margin: 0 3px 4px auto; }
+.card details[open] summary::after { transform: rotate(225deg); margin-bottom: -4px; }
+.card details[open] { padding-bottom: 12px; }
+.card details p { margin: 0 0 8px; }
 .card details a { color: var(--mint); text-underline-offset: 3px; }
 .card .btn { text-align: center; white-space: normal; }
 </style>
