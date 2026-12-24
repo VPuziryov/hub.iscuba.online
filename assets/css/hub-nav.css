@@ -1,0 +1,19 @@
+.hub-languages {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:center;
+  gap:4px 16px;
+  margin:12px auto;
+}
+.hub-languages a, .hub-back {
+  color:var(--mint);
+  text-underline-offset:4px;
+  padding:6px 0;
+}
+.hub-languages [aria-current] { color:var(--txt); font-weight:700 }
+.egypt-header { flex-wrap:wrap; gap:10px }
+#egypt-link { text-align:center }
+@media (max-width:560px) {
+  .hub-back { order:3; width:100%; font-size:14px }
+}
