@@ -35,11 +35,11 @@ input:checked + span { text-decoration:line-through; color:var(--muted); }
   .hero h1 { font-size:16pt; }
   .hero .author, .pack p { color:black; font-size:8pt; margin:1mm 0; }
   .groups { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4mm; }
-  .pack { break-inside:avoid; margin-bottom:4mm; }
+  .pack { break-inside:avoid; margin-bottom:3mm; }
   h2 { font-size:11pt; border-bottom:1px solid; padding-bottom:1mm; }
   h2 small { color:black; font-size:9pt; margin-right:2mm; }
   ul { display:block; margin-top:1.5mm; }
-  label { font:inherit; padding:0.45mm 0; min-height:0; gap:1.6mm; align-items:flex-start; }
+  label { font:inherit; padding:0.29mm 0; min-height:0; gap:1.6mm; align-items:flex-start; }
   input { width:9pt; height:9pt; margin-top:1pt; accent-color:black; }
   input:checked + span { color:black; }
 }
