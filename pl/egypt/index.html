@@ -4,8 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 
-<title>Safari nurkowe Egipt — iScuba</title>
-<meta name="description" content="Trasy, sezony i przygotowanie do safari nurkowego w Egipcie." />
+<title>Safari nurkowe w Egipcie – poradniki i lista rzeczy</title>
+<meta name="description" content="Zaplanuj safari nurkowe w Egipcie. Pobierz bezpłatnie 25 porad, przewodnik po trasach Morza Czerwonego, kalendarz i listę rzeczy po angielsku." />
 
 <link rel="canonical" href="https://hub.iscuba.online/pl/egypt/" />
 
@@ -21,6 +21,18 @@
 <link rel="stylesheet" href="/assets/css/base.css">
 
 <link rel="stylesheet" href="/assets/css/hub-nav.css">
+<style>
+.hero p { max-width: 62ch; margin-inline: auto; line-height: 1.5; }
+.hero .author { margin-top: 10px; font-size: 14px; }
+.card details { margin: 14px 0 0; padding: 0 12px; font-size: 14px; line-height: 1.55; }
+.card summary { color: var(--mint); cursor: pointer; padding: 10px 0; min-height: 44px; font-weight: 600; }
+.card summary::after { content: ""; flex: 0 0 7px; height: 7px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); margin: 0 3px 4px auto; }
+.card details[open] summary::after { transform: rotate(225deg); margin-bottom: -4px; }
+.card details[open] { padding-bottom: 12px; }
+.card details p { margin: 0 0 8px; }
+.card details a { color: var(--mint); text-underline-offset: 3px; }
+.card .btn { text-align: center; white-space: normal; }
+</style>
 </head>
 
 <body>
@@ -44,23 +56,18 @@
 
 <!-- HERO -->
 <section class="hero" id="guide">
-<h1>
-Jedziesz na safari nurkowe —
-<br>
-czy dopiero o tym myślisz?
-</h1>
-
-<p>Egipt to nie tylko wakacje. <br>
-To wybór trasy, sezonu i przygotowania.</p>
+<h1>Safari nurkowe w Egipcie: poradniki i listy kontrolne</h1>
+<p>Pierwsze safari na Morzu Czerwonym? Te bezpłatne materiały pomogą Ci wybrać termin, zaplanować dojazd na łódź i spakować sprzęt.</p>
+<p class="author">Vitaly Puziryov · SSI Instructor Trainer</p>
 </section>
 
 <!-- GUIDE -->
 <section class="grid">
 <article class="card">
 
-<h2>📘 25 wskazówek przed safari</h2>
+<h2>📘 25 porad przed pierwszym safari</h2>
 
-<img src="/assets/downloads/25-tips-cover-en.png"
+<img alt="" src="/assets/downloads/25-tips-cover-en.png"
 style="
 width: 78%;
 max-width: 420px;
@@ -74,18 +81,20 @@ box-shadow:
   0 40px 90px rgba(0,0,0,0.25);
 ">
 
-<p>
-Rzeczy, które stają się oczywiste dopiero na pokładzie. <br>
-I wpływają na wybór trasy.
-</p>
+<p>Sprawdź, o co zapytać przed zakupem biletów, od wyboru kabiny po transfer na łódź.</p>
 
 <a class="btn"
 href="/assets/downloads/25_Tips_EN_hub.pdf?v=20261101"
 onclick="fbq('trackCustom','click_egypt_guide');"
 target="_blank">
-📥 Pobierz przewodnik
+📥 Pobierz przewodnik (PDF · po angielsku)
 </a>
 
+<details>
+  <summary>Jak przygotować się do pierwszego safari?</summary>
+  <p>Porównaj godzinę przylotu z godziną wyjazdu z lotniska do portu. Jeśli nie zdążysz na transfer, zaplanuj nocleg na lądzie. Paszport i certyfikat nurkowy trzymaj pod ręką.</p>
+  <a href="#packing">Sprawdź listę rzeczy</a>
+</details>
 </article>
 </section>
 
@@ -93,9 +102,9 @@ target="_blank">
 <section class="grid" id="routes">
 <article class="card">
 
-<h2>🧭 Trasy Morza Czerwonego</h2>
+<h2>🧭 Trasy na Morzu Czerwonym</h2>
 
-<img src="/assets/downloads/egypt-routes-book-pix-EN.png"
+<img alt="" src="/assets/downloads/egypt-routes-book-pix-EN.png"
 style="
 width: 78%;
 max-width: 420px;
@@ -109,10 +118,7 @@ box-shadow:
   0 40px 90px rgba(0,0,0,0.25);
 ">
 
-<p>
-Nie ma „najlepszego safari”. <br>
-Jest trasa dopasowana do Twojego poziomu i sezonu.
-</p>
+<p>Poznaj miejsca nurkowe na północy, południu i dalekim południu. Sprawdź rodzaj nurkowania i zalecany poziom doświadczenia.</p>
 
 <a class="btn secondary"
 href="/assets/downloads/red-sea-routes-en"
@@ -124,6 +130,11 @@ target="_blank">
 Porównaj trasy safari nurkowego w Egipcie →
 </a>
 
+<details>
+  <summary>Jak wybrać trasę safari?</summary>
+  <p>Wybierz dwa miejsca, w których chcesz zanurkować. Porównaj informacje o prądach i wymaganym doświadczeniu z warunkami podczas swoich ostatnich nurkowań.</p>
+  <a href="/pl/egypt/routes/">Porównaj trasy online</a>
+</details>
 </article>
 </section>
 
@@ -131,11 +142,9 @@ Porównaj trasy safari nurkowego w Egipcie →
 <section class="grid" id="seasons">
 <article class="card">
 
-<h2>🌍 Sezony według miesięcy</h2>
+<h2>🌍 Kalendarz sezonów nurkowych</h2>
 
-<p>
-Ta sama trasa w innym czasie to zupełnie inne nurkowania.
-</p>
+<p>Sprawdź temperaturę wody, zalecaną grubość pianki i proponowane trasy w wybranym terminie.</p>
 
 <a class="btn secondary"
 href="/assets/downloads/EGYPT-ROUTES-BY-SEASON-en.pdf?v=20261101"
@@ -144,6 +153,11 @@ target="_blank">
 📥 Pobierz kalendarz (PDF · po angielsku)
 </a>
 
+<details>
+  <summary>Kiedy jechać na safari nurkowe do Egiptu?</summary>
+  <p>Na styczeń i luty kalendarz podaje 22–23 °C i poleca wraki na północy. Zastanów się, czy w takiej temperaturze będzie Ci komfortowo nurkować przez kilka dni z rzędu.</p>
+  <a href="#routes">Zobacz przewodnik po trasach</a>
+</details>
 </article>
 </section>
 
@@ -151,20 +165,22 @@ target="_blank">
 <section class="grid" id="packing">
 <article class="card">
 
-<h2>🎒 Przygotowanie do safari</h2>
+<h2>🎒 Lista rzeczy na safari nurkowe</h2>
 
-<p>
-Problemy nie zaczynają się pod wodą.  
-Zaczynają się od tego, co zostawiłeś w domu.
-</p>
+<p>Podczas pakowania odhaczaj dokumenty, sprzęt nurkowy i akcesoria fotograficzne.</p>
 
 <a class="btn secondary"
 href="/assets/downloads/Packing-List-EN.png"
 onclick="fbq('trackCustom','click_egypt_packing');"
 target="_blank">
-📥 Pobierz listę
+📥 Pobierz listę (PNG · po angielsku)
 </a>
 
+<details>
+  <summary>Co zabrać na safari nurkowe?</summary>
+  <p>Pomyśl też o przerwach między nurkowaniami. Spakuj wiatrówkę i ciepłą bluzę. Obok każdego urządzenia połóż pasującą ładowarkę i kabel.</p>
+  <a href="#guide">Wróć do 25 porad</a>
+</details>
 </article>
 </section>
 
