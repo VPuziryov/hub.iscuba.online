@@ -1,3 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
 [[headers]]
   for = "/*"
   [headers.values]
@@ -57,3 +59,22 @@ force = true
   for = "/sitemap.xml"
   [headers.values]
     Cache-Control = "no-cache"
+
+# Neutral Routes Guide entry: prevent indexing and long-lived caching.
+[[headers]]
+  for = "/egypt/routes"
+  [headers.values]
+    Cache-Control = "no-store"
+    X-Robots-Tag = "noindex, follow"
+
+[[headers]]
+  for = "/egypt/routes/"
+  [headers.values]
+    Cache-Control = "no-store"
+    X-Robots-Tag = "noindex, follow"
+
+[[headers]]
+  for = "/egypt/routes/index.html"
+  [headers.values]
+    Cache-Control = "no-store"
+    X-Robots-Tag = "noindex, follow"
