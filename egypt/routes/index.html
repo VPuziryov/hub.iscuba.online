@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <meta name="referrer" content="no-referrer">
+  <title>Redirecting to the Red Sea Routes Guide | iScuba</title>
+  <script>
+    (function () {
+      // Match the HUB's existing lang cookie, navigator.language and RU-group rules.
+      var supported = ['ru', 'en', 'de', 'fr', 'it', 'lv', 'pl'];
+      var ruGroup = ['ru', 'uk', 'be', 'kk'];
+
+      function getCookie(name) {
+        var match = document.cookie.match('(^|;)\\s*' + name + '\\s*=\\s*([^;]+)');
+        return match ? match.pop() : '';
+      }
+
+      function redirect(lang) {
+        window.location.replace('/' + lang + '/egypt/routes/' +
+          window.location.search + window.location.hash);
+      }
+
+      var saved = getCookie('lang');
+      if (supported.includes(saved)) {
+        redirect(saved);
+        return;
+      }
+
+      // Same crawler fallback as the central HUB entry.
+      var userAgent = (navigator.userAgent || '').toLowerCase();
+      if (/bot|crawl|spider/.test(userAgent)) {
+        redirect('en');
+        return;
+      }
+
+      var browserLang = (navigator.language || '').toLowerCase().slice(0, 2);
+      var lang = 'en';
+      if (ruGroup.includes(browserLang)) lang = 'ru';
+      else if (supported.includes(browserLang)) lang = browserLang;
+
+      document.cookie = 'lang=' + lang + '; path=/; max-age=31536000';
+      redirect(lang);
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirecting to the <a href="/en/egypt/routes/">Red Sea Routes Guide</a>…</p>
+  <noscript>
+    <p>JavaScript is required to select the guide language automatically.
+      <a href="/en/egypt/routes/">Open the English guide</a>.</p>
+  </noscript>
+</body>
+</html>
