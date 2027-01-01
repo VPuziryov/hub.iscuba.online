@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <meta name="referrer" content="no-referrer">
+  <title>Redirecting to the Red Sea Routes Guide | iScuba</title>
+  <script>
+    (function () {
+      // Match the HUB's existing lang cookie, navigator.language and RU-group rules.
+      var supported = ['ru', 'en', 'de', 'fr', 'it', 'lv', 'pl'];
+      var ruGroup = ['ru', 'uk', 'be', 'kk'];
+
+      function getCookie(name) {
+        var match = document.cookie.match('(^|;)\\s*' + name + '\\s*=\\s*([^;]+)');
+        return match ? match.pop() : '';
+      }
+
+      function detectLang() {
+        var saved = getCookie('lang');
+        if (supported.includes(saved)) return saved;
+
+        var browserLang = (navigator.language || '').toLowerCase().slice(0, 2);
+        if (ruGroup.includes(browserLang)) return 'ru';
+        if (supported.includes(browserLang)) return browserLang;
+        return 'en';
+      }
+
+      var lang = detectLang();
+      document.cookie = 'lang=' + lang + '; path=/; max-age=31536000';
+      // Preserve the original query byte-for-byte, including UTM/fbclid, and fragment.
+      window.location.replace('/' + lang + '/egypt/routes/' +
+        window.location.search + window.location.hash);
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirecting to the <a href="/en/egypt/routes/">Red Sea Routes Guide</a>…</p>
+  <noscript>
+    <p>JavaScript is required to select the guide language automatically.
+      <a href="/en/egypt/routes/">Open the English guide</a>.</p>
+  </noscript>
+</body>
+</html>
